@@ -1,0 +1,5 @@
+Dev Log (11:29 am 3/3/23):
+Title Screen works
+Intro works
+Battle System works
+First boss is completed

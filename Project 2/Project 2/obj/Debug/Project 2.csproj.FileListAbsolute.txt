@@ -1,0 +1,14 @@
+C:\Users\blais\Documents\KU\CSC 240\Project 2 - IF Game\Project 2\Project 2\bin\Debug\Project 2.exe.config
+C:\Users\blais\Documents\KU\CSC 240\Project 2 - IF Game\Project 2\Project 2\bin\Debug\Project 2.exe
+C:\Users\blais\Documents\KU\CSC 240\Project 2 - IF Game\Project 2\Project 2\bin\Debug\Project 2.pdb
+C:\Users\blais\Documents\KU\CSC 240\Project 2 - IF Game\Project 2\Project 2\obj\Debug\Project 2.csproj.AssemblyReference.cache
+C:\Users\blais\Documents\KU\CSC 240\Project 2 - IF Game\Project 2\Project 2\obj\Debug\Project 2.csproj.CoreCompileInputs.cache
+C:\Users\blais\Documents\KU\CSC 240\Project 2 - IF Game\Project 2\Project 2\obj\Debug\Project 2.exe
+C:\Users\blais\Documents\KU\CSC 240\Project 2 - IF Game\Project 2\Project 2\obj\Debug\Project 2.pdb
+C:\Users\blais\Documents\KU\Previous Classes\CSC 240\Project 2 - IF Game\Project 2\Project 2\bin\Debug\Project 2.exe.config
+C:\Users\blais\Documents\KU\Previous Classes\CSC 240\Project 2 - IF Game\Project 2\Project 2\bin\Debug\Project 2.exe
+C:\Users\blais\Documents\KU\Previous Classes\CSC 240\Project 2 - IF Game\Project 2\Project 2\bin\Debug\Project 2.pdb
+C:\Users\blais\Documents\KU\Previous Classes\CSC 240\Project 2 - IF Game\Project 2\Project 2\obj\Debug\Project 2.csproj.AssemblyReference.cache
+C:\Users\blais\Documents\KU\Previous Classes\CSC 240\Project 2 - IF Game\Project 2\Project 2\obj\Debug\Project 2.csproj.CoreCompileInputs.cache
+C:\Users\blais\Documents\KU\Previous Classes\CSC 240\Project 2 - IF Game\Project 2\Project 2\obj\Debug\Project 2.exe
+C:\Users\blais\Documents\KU\Previous Classes\CSC 240\Project 2 - IF Game\Project 2\Project 2\obj\Debug\Project 2.pdb

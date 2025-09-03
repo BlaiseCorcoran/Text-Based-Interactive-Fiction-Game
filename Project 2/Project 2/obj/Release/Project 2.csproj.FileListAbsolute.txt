@@ -1,0 +1,14 @@
+C:/Users/blais/Documents/KU/Previous Classes/CSC 240/Project 2 - IF Game/Project 2/Project 2/bin/Release/Project 2.exe.config
+C:/Users/blais/Documents/KU/Previous Classes/CSC 240/Project 2 - IF Game/Project 2/Project 2/bin/Release/Project 2.exe
+C:/Users/blais/Documents/KU/Previous Classes/CSC 240/Project 2 - IF Game/Project 2/Project 2/bin/Release/Project 2.pdb
+C:/Users/blais/Documents/KU/Previous Classes/CSC 240/Project 2 - IF Game/Project 2/Project 2/obj/Release/Project 2.csproj.AssemblyReference.cache
+C:/Users/blais/Documents/KU/Previous Classes/CSC 240/Project 2 - IF Game/Project 2/Project 2/obj/Release/Project 2.csproj.CoreCompileInputs.cache
+C:/Users/blais/Documents/KU/Previous Classes/CSC 240/Project 2 - IF Game/Project 2/Project 2/obj/Release/Project 2.exe
+C:/Users/blais/Documents/KU/Previous Classes/CSC 240/Project 2 - IF Game/Project 2/Project 2/obj/Release/Project 2.pdb
+/Users/user/Desktop/Undergrad Projects/Project 2 - IF Game/Project 2/Project 2/bin/Release/Project 2.exe.config
+/Users/user/Desktop/Undergrad Projects/Project 2 - IF Game/Project 2/Project 2/bin/Release/Project 2.exe
+/Users/user/Desktop/Undergrad Projects/Project 2 - IF Game/Project 2/Project 2/bin/Release/Project 2.pdb
+/Users/user/Desktop/Undergrad Projects/Project 2 - IF Game/Project 2/Project 2/obj/Release/Project 2.csproj.AssemblyReference.cache
+/Users/user/Desktop/Undergrad Projects/Project 2 - IF Game/Project 2/Project 2/obj/Release/Project 2.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/Undergrad Projects/Project 2 - IF Game/Project 2/Project 2/obj/Release/Project 2.exe
+/Users/user/Desktop/Undergrad Projects/Project 2 - IF Game/Project 2/Project 2/obj/Release/Project 2.pdb

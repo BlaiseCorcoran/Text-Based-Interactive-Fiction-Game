@@ -1,0 +1,37 @@
+Basic Outline for Project 2
+Title: 	        The Great Escape From K-Mart!!
+
+Setting:        K-Mart
+
+# Of Rooms:   	11
+
+Rough Idea:	-Rated T for Teen
+		-Only 4 Inventory Spots
+		-Game Will Include Quirky Dialogue
+		-Start Point is in Janitor Supply Closet in a dying K-Mart
+		-Player stats start out as 40 health and 20 damage
+			I. health will only go up to 100 on a normal route, but can go up to 120 if you rest on the bed
+			II. damage never maxes out (Use this to your advantage) 
+		-First Boss: 
+			I. will gain +20 health (60 health total) after first boss is defeated
+			II. player is prompted to pick up one of three "weapons"
+				i.   if item 1 is picked up the player can do +20 more damage 
+				ii.  if item 2 is picked up the player can do +10 more damage 
+				iii. if item 3 is picked up the player can do +30 more damage 
+		-Second Boss: 
+			I. will gain +20 health (80 health total) after to after second boss is defeated
+			II. player is prompted to pick up another of three weapons
+				i.   if item 1 is picked up the player can do +20 more damage 
+				ii.  if item 2 is picked up the player can do +10 more damage 
+				iii. if item 3 is picked up the player can do +30 more damage 
+		-Third Boss:
+			I. will gain +20 health (100 health total) after the third boss is defeated
+			III. player is prompted to pick up another of the three weapons
+				i.   if item 1 is picked up the player can do +20 more damage 
+				ii.  if item 2 is picked up the player can do +10 more damage 
+				iii. if item 3 is picked up the player can do +30 more damage
+		-Final Boss is the Mr. Bluelight, 120 health and can deal up to 100 damage
+			I. Beating Mr. Bluelight will finish the game
+		-End Point is the Parking Lot/Outside Entrance
+		-Conclusion to game is that you wake up and realize it was all a dream
+		-Possible to skip the 2nd and 3rd boss, but not recommended
